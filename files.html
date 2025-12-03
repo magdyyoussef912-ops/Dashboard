@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="css/framework.css">
+    <link rel="stylesheet" href="css/master.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page d-flex">
+        <div class="sidebar p-20 p-relative">
+            <h3 class="c-e txt-c mt-0 fw-l" >Master</h3>
+            <ul >
+                <li>
+                    <a class=" d-flex align-center mb-20 fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="index.html">
+                        <i class="fa-solid fa-house fa-fw"></i>
+                        <span>Dashboard</span> 
+                    </a>
+                </li>
+                <li >
+                    <a class=" d-flex align-center fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="settings.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="profile.html">
+                        <i class="fa-regular fa-user fa-fw"></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span>Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span>Courses</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="active d-flex align-center fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="files.html">
+                        <i class="fa-regular fa-file fa-fw"></i>
+                        <span>Files</span>
+                    </a>
+                </li>
+                <li>
+                    <a class=" d-flex align-center fs-12 c-e p-10 rad-6 bg-a mb-10 fw-l" href="plans.html">
+                        <i class="fa-regular fa-credit-card fa-fw"></i>
+                        <span>Plans</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="content w-full">
+
+            <div class="header p-15 space-between">
+                <div class="search p-relative">
+                    <input type="search" class="rad-6 p-10" name="" id="" placeholder="Type A Keyword">
+                </div>
+                <div class="icons d-flex align-center">
+                    <span class="notification p-relative">
+                        <i class="c-e fa-regular fa-bell fa-fw"></i>
+                    </span>
+                    <a href="index.html">
+                        <img src="imgs/avatar.png" class="avatar-to-home" alt="">
+                    </a>
+                </div>
+            </div>
+            <h1 class="p-relative c-e fw-l">Files</h1>
+                <div class="files-page d-flex g-20 m-20">
+
+                    <div class="file-state bc-section rad-6 p-20">
+                        <h2 class="fs-25 c-p mt-0">Files Statistics</h2>
+                        <div class="d-flex align-center p-10">
+                            <i class="fa-solid fa-lg fa-file-pdf blue bg-blue center-flex mr-10 icon"></i>
+                            <div class="info">
+                                <span class="fs-15 d-block">PDF Files</span>
+                                <span class="c-p mt-5">130</span>
+                            </div>
+                            <div class="size c-grey ">6.5GB</div>
+                        </div>    
+                        <div class="d-flex align-center p-10">
+                            <i class="fa-regular fa-file-image orange bg-ornage center-flex mr-10 icon"></i>
+                            <div class="info">
+                                <span class="fs-15 d-block">Images</span>
+                                <span class="c-p mt-5">115</span>
+                            </div>
+                            <div class="size c-grey ">3.8GB</div>
+                        </div>    
+                        <div class="d-flex align-center p-10">
+                            <i class="fa-solid fa-file-word red bg-red center-flex mr-10 icon"></i>
+                            <div class="info">
+                                <span class="fs-15 d-block">Word Files</span>
+                                <span class="c-p mt-5">110 Files</span>
+                            </div>
+                            <div class="size c-grey ">3.2GB</div>
+                        </div>    
+                        <div class="d-flex align-center p-10">
+                            <i class="fa-solid fa-file-csv green bg-green center-flex mr-10 icon"></i>
+                            <div class="info">
+                                <span class="fs-15 d-block">CSV Files</span>
+                                <span class="c-p mt-5">99 Files</span>
+                            </div>
+                            <div class="size c-grey ">2.9GB</div>
+                        </div>    
+                        <a href="#" class="btn-shape align-center"><i class="fa-solid fa-angles-up mr-10 fs-12"></i>Upload</a>
+                    </div>
+                    <div class="files d-grid g-20">
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/pdf.svg"  alt="">
+                                <span class="d-block">my-file.pdf</span>
+                            </div>
+                            <p class="fs-15 c-p ">Admin</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">20/06/2025</span>
+                                <span class="">5.5MB</span>
+                            </div>
+                        </div>
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/avi.svg"  alt="">
+                                <span class="d-block">my-file.avi</span>
+                            </div>
+                            <p class="fs-15 c-p ">Uploader</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">21/06/2025</span>
+                                <span class="">12.5MB</span>
+                            </div>
+                        </div>
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/eps.svg"  alt="">
+                                <span class="d-block">my-file.eps</span>
+                            </div>
+                            <p class="fs-15 c-p ">Coder</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">30/06/2025</span>
+                                <span class="">2.5MB</span>
+                            </div>
+                        </div>
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/dll.svg"  alt="">
+                                <span class="d-block">my-file.dll</span>
+                            </div>
+                            <p class="fs-15 c-p ">Designer</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">30/06/2025</span>
+                                <span class="">2.5MB</span>
+                            </div>
+                        </div>
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/png.svg"  alt="">
+                                <span class="d-block">my-file.png</span>
+                            </div>
+                            <p class="fs-15 c-p ">User</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">30/06/2025</span>
+                                <span class="">2.5MB</span>
+                            </div>
+                        </div>
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/eps.svg"  alt="">
+                                <span class="d-block">my-file.eps</span>
+                            </div>
+                            <p class="fs-15 c-p ">coding</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">30/06/2025</span>
+                                <span class="">2.5MB</span>
+                            </div>
+                        </div>
+                        <div class="file p-relative bc-section p-20 rad-6 b-shadow ">
+                            <i class="fa-solid fa-download c-p"></i>
+                            <div class="img-file txt-c">
+                                <img src="imgs/psd.svg"  alt="">
+                                <span class="d-block">my-file.psd</span>
+                            </div>
+                            <p class="fs-15 c-p ">Designer</p>
+                            <div class="size space-between fs-12 c-p p-10">
+                                <span class="">30/06/2025</span>
+                                <span class="">2.5MB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+        </div>
+    </div>
+</body>
+</html>
